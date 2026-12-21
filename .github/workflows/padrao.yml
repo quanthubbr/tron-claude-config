@@ -1,0 +1,12 @@
+name: padrao
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, edited]
+
+jobs:
+  padrao:
+    uses: quanthubbr/quanthub-standards/.github/workflows/padrao-repo.yml@main
+    with:
+      modo: legado # repo que já existia: só bloqueia o que o PR adiciona; "novo" para repo criado no padrão
+      fluxo: main # "main" só em repo de infra ou de configuração
